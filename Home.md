@@ -1,6 +1,6 @@
 **Navigation Drawer in libGDX**
 
-![sa](https://media.giphy.com/media/bjCqQPDumI4Le/giphy.gif)
+![](https://media.giphy.com/media/3ohhwgq7eHLruXPWuY/giphy.gif)
 
 As [Navigation Drawer](https://developer.android.com/training/implementing-navigation/nav-drawer.html) says.
 
